@@ -4,7 +4,7 @@ An AI-powered web application for managing and monitoring the daily operations o
 
 This is an academic prototype (MCA final-year capstone). The case study is the **Port of Singapore**. It is not affiliated with the Maritime and Port Authority of Singapore (MPA) and does not use any confidential port data.
 
-**Live demo:** https://smartport-singapore.duckdns.org
+**Live demo:** https://smartport-singapore.duckdns.org(AWS should be ON)
 **API docs (Swagger UI):** https://smartport-singapore.duckdns.org/api/docs
 
 ---
