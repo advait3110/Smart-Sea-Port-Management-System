@@ -304,6 +304,12 @@ pytest
 - The PDF report uses a built-in font. Characters outside Western European letters print as "?".
 
 ---
+## Screenshots
+<img width="959" height="453" alt="Screenshot 2026-11-10 224841" src="https://github.com/user-attachments/assets/717c11d0-5e68-4002-9b95-84bd81cf67ac" />
+
+<img width="1920" height="1080" alt="Screenshot (415)" src="https://github.com/user-attachments/assets/8260a7f2-983c-49f5-8882-0eea2713787c" />
+
+<img width="1920" height="1080" alt="Screenshot (474)" src="https://github.com/user-attachments/assets/771cf67b-60b2-47f2-a833-b18f516d3ccf" />
 
 ## Author
 
